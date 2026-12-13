@@ -1,1 +1,1 @@
-только проверьте не на версии PyQT 6 а на версии 6.6.0
+py -m pip freeze > requirements.txt
